@@ -25,53 +25,53 @@ Results will be written to each dataset's directory and aggregated into `results
 
 ### Supervised (20 datasets -- all real-world)
 
-| # | Dataset | Source | Samples | Features | Classes |
-|---|---------|--------|---------|----------|---------|
-| 1 | Iris | sklearn | 150 | 4 | 3 |
-| 2 | Wine | sklearn | 178 | 13 | 3 |
-| 3 | Breast Cancer | sklearn | 569 | 30 | 2 |
-| 4 | Digits | sklearn | 1,797 | 64 | 10 |
-| 5 | Covertype | OpenML | 5,000 | 54 | 7 |
-| 6 | Diabetes | OpenML | 768 | 8 | 2 |
-| 7 | Vehicle | OpenML | 846 | 18 | 4 |
-| 8 | Segment | OpenML | 2,310 | 19 | 7 |
-| 9 | Ionosphere | OpenML | 351 | 34 | 2 |
-| 10 | Sonar | OpenML | 208 | 60 | 2 |
-| 11 | Glass | OpenML | 214 | 9 | 6 |
-| 12 | Ecoli | OpenML | 336 | 7 | 8 |
-| 13 | Yeast | OpenML | 1,484 | 8 | 10 |
-| 14 | Letter Recognition | OpenML | 5,000 | 16 | 26 |
-| 15 | Pendigits | OpenML | 5,000 | 16 | 10 |
-| 16 | Optdigits | OpenML | 5,000 | 64 | 10 |
-| 17 | Steel Plates Fault | OpenML | 1,941 | 33 | 2 |
-| 18 | Waveform | OpenML | 5,000 | 40 | 3 |
-| 19 | MFeat-Fourier | OpenML | 2,000 | 76 | 10 |
-| 20 | HAR | UCI/OpenML | 5,000 | 561 | 6 |
+| #   | Dataset            | Source     | Samples | Features | Classes |
+| --- | ------------------ | ---------- | ------- | -------- | ------- |
+| 1   | Iris               | sklearn    | 150     | 4        | 3       |
+| 2   | Wine               | sklearn    | 178     | 13       | 3       |
+| 3   | Breast Cancer      | sklearn    | 569     | 30       | 2       |
+| 4   | Digits             | sklearn    | 1,797   | 64       | 10      |
+| 5   | Covertype          | OpenML     | 5,000   | 54       | 7       |
+| 6   | Diabetes           | OpenML     | 768     | 8        | 2       |
+| 7   | Vehicle            | OpenML     | 846     | 18       | 4       |
+| 8   | Segment            | OpenML     | 2,310   | 19       | 7       |
+| 9   | Ionosphere         | OpenML     | 351     | 34       | 2       |
+| 10  | Sonar              | OpenML     | 208     | 60       | 2       |
+| 11  | Glass              | OpenML     | 214     | 9        | 6       |
+| 12  | Ecoli              | OpenML     | 336     | 7        | 8       |
+| 13  | Yeast              | OpenML     | 1,484   | 8        | 10      |
+| 14  | Letter Recognition | OpenML     | 5,000   | 16       | 26      |
+| 15  | Pendigits          | OpenML     | 5,000   | 16       | 10      |
+| 16  | Optdigits          | OpenML     | 5,000   | 64       | 10      |
+| 17  | Steel Plates Fault | OpenML     | 1,941   | 33       | 2       |
+| 18  | Waveform           | OpenML     | 5,000   | 40       | 3       |
+| 19  | MFeat-Fourier      | OpenML     | 2,000   | 76       | 10      |
+| 20  | HAR                | UCI/OpenML | 5,000   | 561      | 6       |
 
 ### Unsupervised (20 datasets -- 15 synthetic, 5 real-world)
 
-| # | Dataset | Source Type | Samples | Features | Clusters |
-|---|---------|-------------|---------|----------|----------|
-| 1 | Make Circles | Synthetic | 1,000 | 2 | 2 |
-| 2 | Make Moons | Synthetic | 1,000 | 2 | 2 |
-| 3 | Make Blobs (3 centers) | Synthetic | 1,000 | 2 | 3 |
-| 4 | Make Blobs (10 centers) | Synthetic | 1,000 | 2 | 10 |
-| 5 | Swiss Roll | Synthetic | 1,500 | 3 | 3 |
-| 6 | S-Curve | Synthetic | 1,500 | 3 | 3 |
-| 7 | Anisotropic Blobs | Synthetic | 1,000 | 2 | 3 |
-| 8 | Varied Variance Blobs | Synthetic | 1,000 | 2 | 3 |
-| 9 | Noisy Circles | Synthetic | 1,000 | 2 | 2 |
-| 10 | Noisy Moons | Synthetic | 1,000 | 2 | 2 |
-| 11 | Interlocking Rings | Synthetic | 1,000 | 3 | 2 |
-| 12 | Torus | Synthetic | 1,000 | 3 | 4 |
-| 13 | Clusters on Sphere | Synthetic | 1,000 | 3 | 5 |
-| 14 | Figure Eight | Synthetic | 1,000 | 2 | 2 |
-| 15 | Nested Spheres | Synthetic | 1,000 | 3 | 2 |
-| 16 | Iris | Real | 150 | 4 | 3 |
-| 17 | Wine | Real | 178 | 13 | 3 |
-| 18 | Digits | Real | 1,000 | 64 | 10 |
-| 19 | Breast Cancer | Real | 569 | 30 | 2 |
-| 20 | Pendigits | Real | 1,000 | 16 | 10 |
+| #   | Dataset                 | Source Type | Samples | Features | Clusters |
+| --- | ----------------------- | ----------- | ------- | -------- | -------- |
+| 1   | Make Circles            | Synthetic   | 1,000   | 2        | 2        |
+| 2   | Make Moons              | Synthetic   | 1,000   | 2        | 2        |
+| 3   | Make Blobs (3 centers)  | Synthetic   | 1,000   | 2        | 3        |
+| 4   | Make Blobs (10 centers) | Synthetic   | 1,000   | 2        | 10       |
+| 5   | Swiss Roll              | Synthetic   | 1,500   | 3        | 3        |
+| 6   | S-Curve                 | Synthetic   | 1,500   | 3        | 3        |
+| 7   | Anisotropic Blobs       | Synthetic   | 1,000   | 2        | 3        |
+| 8   | Varied Variance Blobs   | Synthetic   | 1,000   | 2        | 3        |
+| 9   | Noisy Circles           | Synthetic   | 1,000   | 2        | 2        |
+| 10  | Noisy Moons             | Synthetic   | 1,000   | 2        | 2        |
+| 11  | Interlocking Rings      | Synthetic   | 1,000   | 3        | 2        |
+| 12  | Torus                   | Synthetic   | 1,000   | 3        | 4        |
+| 13  | Clusters on Sphere      | Synthetic   | 1,000   | 3        | 5        |
+| 14  | Figure Eight            | Synthetic   | 1,000   | 2        | 2        |
+| 15  | Nested Spheres          | Synthetic   | 1,000   | 3        | 2        |
+| 16  | Iris                    | Real        | 150     | 4        | 3        |
+| 17  | Wine                    | Real        | 178     | 13       | 3        |
+| 18  | Digits                  | Real        | 1,000   | 64       | 10       |
+| 19  | Breast Cancer           | Real        | 569     | 30       | 2        |
+| 20  | Pendigits               | Real        | 1,000   | 16       | 10       |
 
 ## Directory Structure
 
@@ -97,6 +97,7 @@ TDA_Benchmark_Study/
 ```
 
 Each experiment directory contains:
+
 - `experiment.py` -- runs the full pipeline and saves results
 - `writeup.md` -- analysis and discussion
 - `figures/` -- generated plots
@@ -105,5 +106,5 @@ Each experiment directory contains:
 
 Datasets come from two categories, which are clearly distinguished throughout:
 
-- **Real-world datasets**: Loaded via sklearn `load_*`, `fetch_openml`, or local files (e.g., Iris, Wine, HAR).
+- **Real-world datasets**: Loaded via sklearn `load_*`, `fetch_openml`, or the [UCI Machine Learning Repository](https://archive.ics.uci.edu/) (e.g., Iris, Wine, HAR).
 - **Synthetic datasets**: Generated via sklearn `make_*` or manual numpy construction (e.g., make_circles, torus). These are clearly labeled as **synthetically generated** in all results and writeups.
